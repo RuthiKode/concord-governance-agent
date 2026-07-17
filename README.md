@@ -151,7 +151,7 @@ node server/index.js
 
 Open **http://localhost:4000**
 
-### 5. (Optional) Run the Nitrostack MCP server
+### 5. Run the Nitrostack MCP server
 
 ```bash
 cd my-mcp-server
