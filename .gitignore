@@ -28,3 +28,6 @@ Thumbs.db
 
 # NitroStudio local state
 my-mcp-server/.nitrostudio/
+
+# Local editor/tool config
+.claude/
