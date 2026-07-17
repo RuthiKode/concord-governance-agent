@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables — never commit real secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build output
+client/dist/
+my-mcp-server/dist/
+my-mcp-server/src/widgets/.next/
+my-mcp-server/src/widgets/out/
+my-mcp-server/src/widgets/node_modules/
+
+# Logs
+*.log
+server/audit.log
+audit-chain.jsonl
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NitroStudio local state
+my-mcp-server/.nitrostudio/
